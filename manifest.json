@@ -1,0 +1,11 @@
+{
+  "name": "New MNV Unisex Family Salon & Spa",
+  "short_name": "New MNV Spa",
+  "description": "Luxury massage and spa website for New MNV Unisex Family Salon & Spa.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0b0907",
+  "theme_color": "#0b0907",
+  "lang": "en",
+  "orientation": "portrait-primary"
+}
